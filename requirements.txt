@@ -1,0 +1,6 @@
+flask
+docx2txt
+PyPDF2
+pdfplumber 
+gunicorn
+reportlab 
